@@ -23,6 +23,8 @@ jobs:
       - name: Generate private-aware stats (pinned Python github-stats)
         env:
           ACCESS_TOKEN: ${{ secrets.STATS_PAT }}
+          # Contributed-to upstream repos would add their stars and forks to the card
+          EXCLUDED: flutter/flutter,flutter/website
         run: |
           set -euo pipefail
           if [ -z "${ACCESS_TOKEN:-}" ]; then
