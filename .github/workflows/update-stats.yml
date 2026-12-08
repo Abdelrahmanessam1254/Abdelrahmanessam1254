@@ -46,6 +46,11 @@ jobs:
           pip install -r requirements.txt
           python generate_images.py
 
+          if grep -q "No Name" generated/overview.svg; then
+            echo "::error::Stats came back empty. STATS_PAT is probably expired or missing scopes. Create a new classic PAT (repo + read:user) and update the secret."
+            exit 1
+          fi
+
           mkdir -p "$GITHUB_WORKSPACE/assets"
           cp generated/overview.svg "$GITHUB_WORKSPACE/assets/overview.svg"
           cp generated/languages.svg "$GITHUB_WORKSPACE/assets/top-langs.svg"
