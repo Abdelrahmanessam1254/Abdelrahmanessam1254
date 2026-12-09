@@ -21,6 +21,7 @@
 ## 🌍 Open Source
 
 - [flutter/website#14175](https://github.com/flutter/website/pull/14175): fixed the iOS add-to-app module setup command *(merged)*
+- [flutter/website#14192](https://github.com/flutter/website/pull/14192): added catalog images for six Cupertino widgets *(merged)*
 - [flutter/flutter#198012](https://github.com/flutter/flutter/pull/198012): clarified how `minLines` behaves when null *(in review)*
 
 ---
