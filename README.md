@@ -22,6 +22,7 @@
 
 - [flutter/website#14175](https://github.com/flutter/website/pull/14175): fixed the iOS add-to-app module setup command *(merged)*
 - [flutter/website#14192](https://github.com/flutter/website/pull/14192): added catalog images for six Cupertino widgets *(merged)*
+- [dart-lang/native#3954](https://github.com/dart-lang/native/pull/3954): made the build runner name the file that changed during a build *(merged)*
 - [flutter/flutter#198012](https://github.com/flutter/flutter/pull/198012): clarified how `minLines` behaves when null *(in review)*
 
 ---
