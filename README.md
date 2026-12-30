@@ -20,7 +20,7 @@
 
 ## 🌍 Open Source
 
-**10 merged pull requests** in other people's projects.
+**11 merged pull requests** in other people's projects.
 
 **Flutter and Dart**
 - [flutter/website#14175](https://github.com/flutter/website/pull/14175): fixed the module creation path in the legacy iOS add-to-app setup
@@ -36,6 +36,7 @@
 **[Corvus](https://github.com/corvus-gateway/corvus) and [nanocoder](https://github.com/Nano-Collective/nanocoder)**
 - [corvus#1150](https://github.com/corvus-gateway/corvus/pull/1150): explained the port and login user for an external Redis (EN/KO docs)
 - [corvus#1149](https://github.com/corvus-gateway/corvus/pull/1149): documented using a private ACME CA only for internal names (EN/KO docs)
+- [corvus#1238](https://github.com/corvus-gateway/corvus/pull/1238): tested the startup script for files with another owner in the data folder
 - [nanocoder#2886](https://github.com/Nano-Collective/nanocoder/pull/2886): kept the test suite out of the developer's real config folder
 
 **In review**
