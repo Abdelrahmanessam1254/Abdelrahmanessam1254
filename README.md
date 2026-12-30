@@ -20,10 +20,26 @@
 
 ## 🌍 Open Source
 
-- [flutter/website#14175](https://github.com/flutter/website/pull/14175): fixed the iOS add-to-app module setup command *(merged)*
-- [flutter/website#14192](https://github.com/flutter/website/pull/14192): added catalog images for six Cupertino widgets *(merged)*
-- [dart-lang/native#3954](https://github.com/dart-lang/native/pull/3954): made the build runner name the file that changed during a build *(merged)*
-- [flutter/flutter#198012](https://github.com/flutter/flutter/pull/198012): clarified how `minLines` behaves when null *(in review)*
+**10 merged pull requests** in other people's projects.
+
+**Flutter and Dart**
+- [flutter/website#14175](https://github.com/flutter/website/pull/14175): fixed the module creation path in the legacy iOS add-to-app setup
+- [flutter/website#14192](https://github.com/flutter/website/pull/14192): added catalog images for six Cupertino widgets
+- [flutter/website#14279](https://github.com/flutter/website/pull/14279): clarified how to switch to a specific Flutter version
+- [dart-lang/native#3954](https://github.com/dart-lang/native/pull/3954): made the build rerun error name the modified file
+
+**[RocketPy](https://github.com/RocketPy-Team/RocketPy) (rocket flight simulation, Python)**
+- [RocketPy#1330](https://github.com/RocketPy-Team/RocketPy/pull/1330): kept the rail button height in sampled and reloaded rockets
+- [RocketPy#1353](https://github.com/RocketPy-Team/RocketPy/pull/1353): kept the rail button radius and name in sampled and reloaded rockets
+- [RocketPy#1354](https://github.com/RocketPy-Team/RocketPy/pull/1354): logged the right upper rail button position for `nose_to_tail` rockets
+
+**[Corvus](https://github.com/corvus-gateway/corvus) and [nanocoder](https://github.com/Nano-Collective/nanocoder)**
+- [corvus#1150](https://github.com/corvus-gateway/corvus/pull/1150): explained the port and login user for an external Redis (EN/KO docs)
+- [corvus#1149](https://github.com/corvus-gateway/corvus/pull/1149): documented using a private ACME CA only for internal names (EN/KO docs)
+- [nanocoder#2886](https://github.com/Nano-Collective/nanocoder/pull/2886): kept the test suite out of the developer's real config folder
+
+**In review**
+- [flutter/flutter#198012](https://github.com/flutter/flutter/pull/198012): clarifying how `minLines` behaves when null
 
 ---
 
