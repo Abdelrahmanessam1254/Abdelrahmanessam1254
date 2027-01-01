@@ -20,7 +20,7 @@
 
 ## 🌍 Open Source
 
-**11 merged pull requests** in other people's projects.
+**12 merged pull requests** in other people's projects.
 
 **Flutter and Dart**
 - [flutter/website#14175](https://github.com/flutter/website/pull/14175): fixed the module creation path in the legacy iOS add-to-app setup
@@ -32,6 +32,7 @@
 - [RocketPy#1330](https://github.com/RocketPy-Team/RocketPy/pull/1330): kept the rail button height in sampled and reloaded rockets
 - [RocketPy#1353](https://github.com/RocketPy-Team/RocketPy/pull/1353): kept the rail button radius and name in sampled and reloaded rockets
 - [RocketPy#1354](https://github.com/RocketPy-Team/RocketPy/pull/1354): logged the right upper rail button position for `nose_to_tail` rockets
+- [RocketPy#1393](https://github.com/RocketPy-Team/RocketPy/pull/1393): kept explicit zeros and used the radii from motor files in `GenericMotor`
 
 **[Corvus](https://github.com/corvus-gateway/corvus) and [nanocoder](https://github.com/Nano-Collective/nanocoder)**
 - [corvus#1150](https://github.com/corvus-gateway/corvus/pull/1150): explained the port and login user for an external Redis (EN/KO docs)
